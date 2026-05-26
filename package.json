@@ -1,0 +1,13 @@
+{
+  "name": "sauce-demo-tests",
+  "version": "1.0.0",
+  "description": "Testes automatizados E2E para SauceDemo — Teste Técnico QA",
+  "scripts": {
+    "test": "cypress run --browser chrome",
+    "test:open": "cypress open",
+    "test:headed": "cypress run --headed --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^15.15.0"
+  }
+}
